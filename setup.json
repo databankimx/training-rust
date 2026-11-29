@@ -54,6 +54,14 @@
       "exe": "cargo",
       "args": [ "fetch" ],
       "requires": [ "rust" ]
+    },
+    {
+      "name": "Runner build (cargo build)",
+      "type": "command",
+      "folder": "lesson-runner\\src-tauri",
+      "exe": "cargo",
+      "args": [ "build" ],
+      "requires": [ "rust", "buildTools" ]
     }
   ],
   "launch": {
