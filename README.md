@@ -178,6 +178,7 @@ Homework steps ask you to write your own program first. The Run button stays dis
 * **`rustc` or `cargo` is not recognized:** close the terminal and open a new one. If that doesn't help, restart your computer.
 * **The first build is very slow:** this is normal. Rust compiles the runner and its dependencies once.
 * **Run shows a linker error:** check that the C++ workload is installed, either in Visual Studio or with the Build Tools, with *Desktop development with C++* chosen.
+* **Setup stops with "Visual Studio Installer exited with code 8006":** Visual Studio is open, or a `devenv.exe` process left behind by an earlier Visual Studio setup (for example, the C# tutorial's) is still running. Close Visual Studio, end any `devenv.exe` process in Task Manager, then run the setup again.
 
 The runner's source code is in the `lesson-runner/` folder.
 

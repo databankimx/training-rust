@@ -279,6 +279,7 @@ Work through these once, to confirm each kind of example runs.
 | The Lesson tab shows no lessons, and the browser console says a module can't be found | The browser libraries are missing. Repeat step 4. |
 | `npm install` fails with a network error | Check your connection or proxy settings. Company policy can also block npm, so ask IT if the error persists. |
 | Run shows a linker error, such as `link.exe not found` | Install the C++ workload, either in Visual Studio or with the Build Tools (step 1), then restart the computer. |
+| The setup stops with `Visual Studio Installer exited with code 8006` | Visual Studio is open, or a `devenv.exe` process left behind by an earlier Visual Studio setup (for example, the C# tutorial's) is still running. Close Visual Studio, end any `devenv.exe` process in Task Manager (Details tab), then run the setup again. |
 | The first build is very slow | This is normal. Rust compiles the runner and its dependencies once. Later builds are much faster. |
 | Chapter 17 says it can't download a crate | The first run of a step with `trpl` needs an internet connection. Check your connection, then press **Run** again. |
 | A web server step can't start, or says the address is in use | Another server is still running on port 7878. Press **Stop** in the runner, then run the step again. |
