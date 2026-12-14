@@ -10,7 +10,7 @@
     "@tauri-apps/cli": "^2"
   },
   "dependencies": {
-    "@viz-js/viz": "^3.31.0",
-    "marked": "^18.4.0"
+    "@viz-js/viz": "^3.32.0",
+    "marked": "^18.4.1"
   }
 }
